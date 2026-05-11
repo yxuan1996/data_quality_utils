@@ -1,0 +1,17 @@
+Metadata-Version: 2.1
+Name: data_quality_utils
+Version: 0.3.5
+Summary: Utility functions for Data Quality Checks
+Home-page: 
+Author: Sim Yi Xuan
+Classifier: Development Status :: Development
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Benchmarking
+Classifier: License :: OSI Approved :: MIT License
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: pyodbc
+Requires-Dist: scipy
