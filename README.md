@@ -14,7 +14,7 @@
 ## Installation
 
 ```bash
-python -m pip install -r requirements.txt
+pip install https://github.com/yxuan1996/data_quality_utils/releases/download/Production/data_quality_utils-0.3.5-py3-none-any.whl
 ```
 
 ## Usage
