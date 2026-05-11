@@ -2,3 +2,4 @@ pandas
 numpy
 pyodbc
 scipy
+mkdocs-material
